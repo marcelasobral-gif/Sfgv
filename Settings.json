@@ -1,0 +1,64 @@
+{
+  "createdTime": "2025-06-12T18:14:41.642Z",
+  "modifiedTime": "2026-02-24T09:33:42.100Z",
+  "deviceSettings": [{
+    "deviceTag": -1454976839,
+    "reportingEnabled": false,
+    "legalCountryCode": "br",
+    "devicePrettyName": "iPhone",
+    "iosDeviceRestriction": "UNSUPPORTED_LANGUAGE",
+    "platformType": "IOS",
+    "deviceCreationTime": "2026-02-24T09:33:42.100Z",
+    "latestLocationReportingSettingChange": {
+      "reportingEnabledModificationTime": "2026-02-24T09:33:42.100Z"
+    },
+    "iosVersion": "26.3",
+    "deviceSpec": {
+      "device": "iPhone12,1"
+    }
+  }, {
+    "deviceTag": 47055139,
+    "reportingEnabled": false,
+    "legalCountryCode": "br",
+    "devicePrettyName": "iPhone",
+    "iosDeviceRestriction": "UNSUPPORTED_LANGUAGE",
+    "platformType": "IOS",
+    "deviceCreationTime": "2025-06-12T18:14:41.642Z",
+    "iosVersion": "26.4",
+    "deviceSpec": {
+      "device": "iPhone17,1"
+    },
+    "deviceActiveness": {
+      "hasSavedTimelineData": false
+    }
+  }],
+  "hasSetRetention": false,
+  "storeVisitControl": {
+    "enabled": true,
+    "updateTime": "2025-06-12T18:14:41.642681085Z"
+  },
+  "timelineEditUploadsControl": {
+    "enabled": false,
+    "updateTime": "2025-06-12T18:14:41.642681085Z"
+  },
+  "encryptedBackupsControls": {
+    "-1454976839": {
+      "enabled": false
+    },
+    "47055139": {
+      "enabled": false
+    }
+  },
+  "retentionControl": {
+    "retentionWindowDays": 90,
+    "updateTime": "2025-06-12T18:14:41.642681085Z"
+  },
+  "timelineEnabled": false,
+  "latestTimelineSettingChange": {
+    "timelineEnabledModificationTime": "2026-02-04T10:01:11.647Z"
+  },
+  "googleOpinionRewardsControl": {
+    "enabled": false,
+    "updateTime": "2025-06-12T18:14:41.642681085Z"
+  }
+}
